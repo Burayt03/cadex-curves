@@ -1,0 +1,12 @@
+build/
+out/
+.vs/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+curves.svg
+curves3d.html
+curves_preview.html
